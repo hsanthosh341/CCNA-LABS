@@ -1,0 +1,51 @@
+It is demonstration of static routing using 5 routers. The network consists of four LAN networks,
+each connected through a switch and an individual router, with all four routers connected to a central router. Static routing is 
+configured to establish communication between different networks and allow devices in one LAN to communicate with devices in other LANs.
+
+Devices:
+5 x router
+4 x switch 
+4 x PCs
+
+Networks:
+192.168.1.0 / 24 - router 1 to pc0
+192.168.2.0 / 24 - router 2 to pc1
+192.168.3.0 / 24 - router 3 to pc2
+192.168.4.0 / 24 - router 4 to pc3
+192.168.5.0 / 24 - router 0 to router 1
+192.168.6.0 / 24 - router 0 to router 2
+192.168.7.0 / 24 - router 0 to router 3
+192.168.8.0 / 24 - router 0 to router 4
+
+Configuration:
+
+static routing in router:
+
+en
+conf t
+ip route 192.168.1.0 255.255.255.0 192.168.8.2
+ip route 192.168.2.0 255.255.255.0 192.168.8.2
+ip route 192.168.3.0 255.255.255.0 192.168.8.2
+ip route 192.168.5.0 255.255.255.0 192.168.8.2
+ip route 192.168.6.0 255.255.255.0 192.168.8.2
+ip route 192.168.7.0 255.255.255.0 192.168.8.2
+do show ip route
+
+commands:
+
+en -> enable mode
+conf t - > configure mode
+ip fa0/1 -> configure router interface
+ip route -> used to set static route in a router
+show ip route - > check ip routes in router
+
+PCs Configuration:
+PC0 – 192.168.1.2   255.255.255.0
+PC1 – 192.168.2.2  255.255.255.0
+PC2 – 192.168.3.2   255.255.255.0
+PC3 – 192.168.4.2   255.255.255.0
+
+testing:
+ping PC0 to PC3
+ping PC1 to PC2
+
