@@ -1,0 +1,29 @@
+DHCP Server Configuration
+
+In this file a DHCP Server is configured. DHCP (Dynamic Host Configuration Protocol) is used to assign IP address to different devices automatically
+from a given range of IPs.
+
+Devices:
+
+1 X Server
+1 X Switch
+5 X PCs
+
+Network address: 192.168.1.0
+Subnet mask : 255.255.255.0 
+Default gateway: 192.168.1.1
+
+Configure a DHCP Server:
+
+Configure IP to the server
+In a server select services -> DHCP.
+In DHCP tab enter the pool name
+Fill default Gateway and DNS server, Here default gateway and DNS server are IP of server itself.
+set starting IP and subnet mask of the network
+set the maximum user
+Click on add to add this IP range into server IPs pool.
+
+Testing:
+ 
+to test the working of DHCP server go to each PCs and change static option to DHCP in IP configuration
+Now DHCP server will automatically pick the available IP address and allocate it to the corresponding PCs.
