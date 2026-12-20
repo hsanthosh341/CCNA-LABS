@@ -1,0 +1,17 @@
+Router has a DHCP Server
+
+Devices:
+1 x router
+1 x switch
+5 x pcs
+
+commands:
+ip dhcp pool LAN
+network 192.168.1.0 255.255.255.0
+default-router 192.168.1.1
+dns-server 8.8.8.8
+ip dhcp excluded-address 192.168.1.1
+exit
+
+A router helps to assign the IP configuration automatically to the devices. 
+the excluded-address is used to exclude that ip address from assigning to the devices and reserve them for router interface that needs a fixed IP address.
