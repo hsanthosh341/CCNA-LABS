@@ -1,0 +1,53 @@
+OFFICE NETWORK DESIGN AND IMPLEMENTATION  
+
+Project Overview:
+This project demonstrates a small office network designed using Cisco Packet Tracer.The network connects three departments 
+through a central switch and router.
+
+Departments:
+Admin Department – VLAN 10
+Finance / HR Department – VLAN 20
+Sales Department – VLAN 30
+
+Devices:
+1 x Cisco 2911 Router
+1 x Cisco 2960 Switch
+3 x Wireless Access Points
+PCs, Laptops, Smartphones and Printers
+
+## Network Configuration
+
+Admin - 192.168.1.0/26
+Finance/HR - 192.168.1.64/26
+Sales - 192.168.1.128/25
+
+Technologies Used:
+
+- VLAN Configuration
+- Inter-VLAN Routing
+- DHCP Configuration
+- Wireless Network Configuration
+- WPA2-PSK Security
+- IP Subnetting
+- Network Connectivity Testing
+
+Project Objectives:
+
+- Separate departments using VLANs.
+- Enable communication between different VLANs.
+- Automatically assign IP addresses using DHCP.
+- Provide wired and wireless connectivity.
+- Configure secure wireless access.
+
+Testing:
+
+- Verified VLAN configuration.
+- Verified trunk connection.
+- Checked DHCP IP address assignment.
+- Tested communication between different departments using ping.
+
+Conclusion:
+
+Successfully designed and configured a three-department network using Cisco Packet Tracer. Implemented VLANs, inter-VLAN routing,
+DHCP and wireless connectivity to simulate a small office network.
+
